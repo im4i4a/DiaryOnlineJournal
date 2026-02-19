@@ -1,0 +1,16 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace DiaryOnlineJournal.Data.Entities.Enum
+{
+    public enum Grade
+    {
+        Two = 2,
+        Three = 3,
+        Four = 4,
+        Five = 5
+    }
+}
